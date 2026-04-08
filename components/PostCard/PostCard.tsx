@@ -1,11 +1,12 @@
 "use client";
 
+import Link from "next/link";
 import { JSX, useState } from "react";
 import { LikeCounter } from "../LikeCounter/LikeCounter";
-import { LikeButton } from "../LikeButton/LikeButton";
 import styles from "./PostCard.module.css";
 
 interface PostCardProps {
+  id: number;
   title: string;
   description: string;
   category: string;
@@ -15,6 +16,7 @@ interface PostCardProps {
 }
 
 export const PostCard = ({
+  id,
   title,
   description,
   category,
@@ -25,7 +27,7 @@ export const PostCard = ({
   const [likesCount, setLikesCount] = useState(likes);
 
   return (
-    <div className={styles.card}>
+    <Link href={`/posts/${id}`} className={styles.card}>
       <img src="/card.svg" alt="карточка" />
 
       <div className={styles["card-header"]}>
@@ -45,10 +47,10 @@ export const PostCard = ({
 
       <div className={styles["card-footer"]}>
         <span>{readingTime}</span>
-        <a href="#" className={styles.read}>
+        <span className={styles.read}>
           Читать <img src="/arrow.svg" alt="стрелка" />
-        </a>
+        </span>
       </div>
-    </div>
+    </Link>
   );
 };
