@@ -1,0 +1,19 @@
+.wrapper {
+    width: 700px;
+}
+
+.img {
+    width: 700px;
+    margin-top: 20px;
+}
+
+.content {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.like {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
