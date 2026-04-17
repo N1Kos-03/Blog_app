@@ -1,4 +1,5 @@
 import { JSX } from "react";
+import styles from "./LikeCounter.module.css";
 
 interface LikeCounterProps {
   count: number;
@@ -6,7 +7,7 @@ interface LikeCounterProps {
 
 export const LikeCounter = ({ count }: LikeCounterProps): JSX.Element => {
   return (
-    <div>
+    <div className={styles.counter}>
       {count} <img src="/like.svg" alt="лайк" /> 
     </div>
   );
