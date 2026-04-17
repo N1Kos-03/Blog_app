@@ -29,6 +29,7 @@ export default async function Home() {
       {posts.slice(0, 10).map((post) => (
         <PostCard
           key={post.id}
+          id={post.id}
           category="Front-end"
           date="1 месяц назад"
           title={post.title}
